@@ -1,0 +1,73 @@
+# Hexo Configuration
+## Docs: https://hexo.io/docs/configuration.html
+
+# Site
+title: WebTools 开发者工具箱
+subtitle: 简易前端工具集
+description: 集成时间戳、Base64、URL 编解码、Hash、进制转换、JSON 格式化等常用小工具
+keywords: developer tools, timestamp, base64, md5, sha, hex, radix, json
+author: fjqisba
+language: zh-CN
+timezone: ''
+
+# URL
+## 部署到 GitHub Pages 项目页时，把 url 改成你的仓库地址，root 与仓库名一致。
+## 例如仓库名为 WebTools，则 root: /WebTools/
+url: https://fjqisba.github.io/WebTools
+root: /WebTools/
+permalink: :year/:month/:day/:title/
+permalink_defaults: pretty
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+
+# Category & Tag (本站未启用博客生成器，以下不影响工具箱页面)
+default_category: uncategorized
+category_map:
+tag_map:
+
+# Metadata
+meta_generator: true
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+
+# Pagination (关闭分页)
+per_page: 0
+pagination_dir: page
+
+# Include / Exclude file(s)
+include:
+exclude:
+ignore:
+
+# Extensions
+theme: toolbox
+
+# Deployment
+## 本仓库通过 GitHub Actions 自动部署，此处留空。
+deploy:
+  type: ''
