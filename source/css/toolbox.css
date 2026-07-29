@@ -529,6 +529,7 @@ select.inp { cursor: pointer; }
 /* ---------- 响应式 ---------- */
 @media (max-width: 860px) {
   .app { grid-template-columns: 1fr; }
+  .main { grid-column: 1; }
   .sidebar {
     position: fixed;
     left: 0; top: 0;
