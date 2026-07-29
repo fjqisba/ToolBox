@@ -210,6 +210,9 @@ button { font-family: inherit; }
 .menu-btn {
   display: none;
 }
+.scrim {
+  display: none;
+}
 
 /* ---------- 主区域 ---------- */
 .main {
